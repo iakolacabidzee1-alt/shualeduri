@@ -733,3 +733,39 @@ img {
     opacity: 1;
     font-weight: 700;
 }
+
+.section-table {
+    width: 100%;
+    max-width: 1200px;
+    margin: 80px auto 0;
+    border-collapse: separate;
+    border-spacing: 0;
+    font-size: 14px;
+}
+
+.section-table th,
+.section-table td {
+    padding: 24px 16px;
+    border: none;
+    text-align: left;
+}
+
+.section-table th:first-child,
+.section-table td:first-child {
+    padding-left: 32px;
+}
+
+.section-table th:last-child,
+.section-table td:last-child {
+    padding-right: 32px;
+}
+
+.section-table th {
+    color: #222222;
+    font-weight: 500;
+}
+
+.section-table td {
+    color: #888888;
+    font-weight: 400;
+}
