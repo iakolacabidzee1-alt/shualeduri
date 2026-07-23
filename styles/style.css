@@ -349,3 +349,158 @@ img {
     transform: translateY(-2px);
     box-shadow: 0 5px 15px rgba(255, 34, 136, 0.4);
 }
+.filter-container {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.filter {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: nowrap;
+}
+
+.div-filter {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.div-filter::-webkit-scrollbar {
+    display: none;
+}
+
+.div-filter p,
+.div-filter .filter-btn {
+    font-size: 14px;
+    font-weight: 400;
+    color: #888888;
+    transition: color 0.3s ease;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+
+.div-filter .filter-btn:hover,
+.filter-img:hover p {
+    color: #222222;
+}
+
+.all .all-text {
+    font-size: 14px;
+    font-weight: 400;
+    color: #222222;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    opacity: 1;
+}
+
+.all {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background-color: #FFFFFF !important;
+    border: 1px solid #EAEAEA;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.filter-img {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid #E7E7E7;
+    border-radius: 8px;
+    padding: 8px 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    background: none;
+}
+
+.filter-img img {
+    width: 24px;
+    height: 24px;
+}
+
+.ui,
+.dark {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.ui > div,
+.dark > div {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.ui > div:hover,
+.dark > div:hover {
+    transform: translateY(-5px);
+}
+
+.ui img,
+.dark img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: box-shadow 0.3s ease;
+}
+
+.ui > div:hover img,
+.dark > div:hover img {
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.ui p,
+.dark p {
+    font-size: 16px;
+    font-weight: 400;
+    color: #222222;
+}
+
+.load-more {
+    width: 100%;
+    max-width: 200px;
+    height: 48px;
+    border-radius: 12px;
+    color: #222222;
+    background-color: #F2F2F2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 8px auto 0;
+    cursor: pointer;
+}
+
+.load-more .load-more-text {
+    font-size: 14px;
+    font-weight: 400;
+    color: #222222;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    margin: 0;
+}
+
+.top-container {
+    display: flex;
+    flex-direction: column;
+}
