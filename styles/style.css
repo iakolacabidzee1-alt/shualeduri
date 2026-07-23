@@ -97,3 +97,69 @@ img {
     height: auto;
     object-fit: contain;
 }
+.home,
+.icon {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    height: 48px;
+    padding: 0 16px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+/* "Home" is the active page in the design, so it carries the pink
+   highlight by default (not only on hover), while the other nav
+   items only pick up the pink highlight on hover. */
+.home {
+    background-color: #FF2288;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.icon {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    height: 48px;
+    padding: 0 16px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.icon:hover {
+    background-color: transparent;
+}
+
+.container .nav-text {
+    color: #AFAFAF;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.container .load {
+    color: #AFAFAF;
+    font-size: 14px;
+    font-weight: 400;
+    margin-top: 16px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    text-align: left;
+
+    transition: color 0.3s ease;
+}
+
+.home .nav-text, .icon:hover .nav-text {
+    color: #FFFFFF;
+}
+
+.menue {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
