@@ -617,3 +617,119 @@ img {
     line-height: 1.2;
     overflow: hidden;
 }
+
+.follow-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 90px;
+    height: 32px;
+    border-radius: 8px;
+    background-color: #FFFFFF !important;
+    border: 1px solid #EAEAEA !important;
+    margin-top: auto !important;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.follow-box.active {
+    background: #FFFFFF !important;
+    background-color: #FFFFFF !important;
+    border: 1px solid #EAEAEA !important;
+}
+
+.follow-box .follow-btn {
+    font-size: 13px;
+    font-weight: 400;
+    color: #888888;
+    letter-spacing: 0;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    margin: 0;
+}
+
+.follow-box.active .follow-btn {
+    color: #222222;
+    opacity: 1;
+}
+
+.follow-box:hover {
+    background-color: #FFFFFF !important;
+}
+
+.follow-box:hover .follow-btn {
+    color: #222222 !important;
+}
+
+.footer-container {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    width: 100%;
+    max-width: 100%;
+}
+
+.div-footer,
+.footer-links-wrapper {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.div-footer h2 {
+    font: normal normal 400 16px/21px 'Nunito Sans', sans-serif;
+    letter-spacing: 0px;
+    color: #222222;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+}
+
+.footer-links-wrapper a {
+    font-size: 14px;
+    font-weight: 400;
+    color: #888888;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-links-wrapper a:hover {
+    color: #222222;
+}
+
+.footer-links-wrapper ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px; /* Assuming there was implicit paragraph spacing before */
+}
+
+.footer-bottom-socials {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.footer-bottom-socials img {
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    margin-right: 12px;
+}
+
+.footer-bottom-socials .smartacademy-text {
+    font-size: 16px;
+    line-height: 21px;
+    letter-spacing: 0px;
+    color: #222222;
+    opacity: 1;
+    font-weight: 700;
+}
