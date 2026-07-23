@@ -32,3 +32,68 @@
     --unnamed-decoration-underline: underline;
 }
 
+
+body {
+    min-height: 100vh;
+    background: #FFFFFF;
+    color: #222222;
+    max-width: 100vw;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.div-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: stretch;
+    background: #FFFFFF;
+}
+
+.container {
+    width: 260px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    overflow-y: auto;
+    flex-shrink: 0;
+    background-color: #222222;
+    padding: 32px 24px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    z-index: 1000;
+}
+
+.design {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.design h4 {
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.site-logo-pic {
+    width: 140px;
+    height: auto;
+    object-fit: contain;
+}
