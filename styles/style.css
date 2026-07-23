@@ -1,0 +1,34 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Nunito Sans', sans-serif;
+}
+
+:root {
+    --unnamed-color-afafaf: #AFAFAF;
+    --unnamed-color-e7e7e700: #E7E7E700;
+    --unnamed-color-222222: #222222;
+    --unnamed-color-ff2288: #FF2288;
+    --unnamed-color-f2f2f2: #F2F2F2;
+    --unnamed-color-ff2222: #FF2222;
+    --unnamed-color-111111: #111111;
+    --unnamed-color-ffffff00: #FFFFFF00;
+    --unnamed-color-4e4eff: #222222;
+
+    --unnamed-font-family-avenir: Avenir;
+    --unnamed-font-style-normal: normal;
+    --unnamed-font-weight-900: 900;
+    --unnamed-font-weight-medium: 500;
+    --unnamed-font-size-14: 14px;
+    --unnamed-font-size-16: 16px;
+    --unnamed-font-size-18: 18px;
+    --unnamed-font-size-42: 42px;
+    --unnamed-character-spacing-0: 0px;
+    --unnamed-line-spacing-21: 21px;
+    --unnamed-line-spacing-24: 24px;
+    --unnamed-line-spacing-57: 57px;
+    --unnamed-line-spacing-22-399999618530273: 22.399999618530273px;
+    --unnamed-decoration-underline: underline;
+}
+
